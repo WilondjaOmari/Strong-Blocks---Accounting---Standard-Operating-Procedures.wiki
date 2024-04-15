@@ -15,3 +15,5 @@
 8. Category should be 50100 Property - Water, Sewer & Trash
 
 9. Description and Memo should be the home address:  Water, Sewer & Trash-#Ccf Water Usage & 02 Du - startdate - end date on the mter
+
+10. Only do Update one time only when saving a water bill
