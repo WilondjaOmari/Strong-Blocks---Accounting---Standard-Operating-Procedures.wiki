@@ -8,4 +8,6 @@
 
 5. fill all of the information according to the billable image 
 
-6. Make you sure you attach the billable and the notes when you're saving the bill 
+6. Make you sure you attach the billable and the notes when you're saving the bill
+
+7. Always mark or close the bill in App folio 
