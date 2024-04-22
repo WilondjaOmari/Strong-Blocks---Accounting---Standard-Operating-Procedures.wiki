@@ -1,12 +1,12 @@
-1. In Quick Books, select the company that is related to the water bill.
+1. In Quick Books, select the company(ex.SBM2) associate with that water bill.
 
 2. Go straight to the vendors in the bookmark and search for Milwaukee Water Works in the search bar.
 
-3. Locate the house by the water Number or the bill account number 
+3. Locate the house by the water Number or the bill account number on the Milwaukee water works official site
 
 4. Click on the account number and it will take you to update or modify the bill
 
-5. Go to Milwaukee water works and search the account by the bill number
+5. Modify the bill base on the new information obtain from Milwaukee water works site
 
 6. Get the correct Bill date, Due date, and the the correct Ccf for that particular bill
 
