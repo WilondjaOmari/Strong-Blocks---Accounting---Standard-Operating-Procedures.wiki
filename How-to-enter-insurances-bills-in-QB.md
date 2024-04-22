@@ -8,4 +8,4 @@
 
 5. Attach the bill PDF 
 
-6.  
+6.  After modifying the bill, you should update the recurring transaction, which typically involves attaching the new PDF. 
