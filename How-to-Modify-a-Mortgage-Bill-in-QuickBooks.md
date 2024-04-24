@@ -11,7 +11,7 @@ checking/verifying  the account number
 
 
 
-**                                          If there are multiple properties.**
+****If there are multiple properties****
 
 
 1. Go to the Google Sheets bank portfolio distribution calculator.
