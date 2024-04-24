@@ -8,3 +8,17 @@ checking/verifying  the account number
 4. For description: Property Address: #account number (total balance), such as 3123 N 37th St: #5019980-00743 ($40,043.12).
 
 5. The first category should  reflect the principal payment, while the second category should be the interest. 
+
+
+
+**                                          If there are multiple properties.**
+
+
+1. Go to the Google Sheets bank portfolio distribution calculator.
+
+2. Navigate to the column associated with the account/bill number on that the financial institution's sheet
+
+3. Change the due date and interest amount (in yellow), and it will do the rest of the calculation for you. 
+
+
+
