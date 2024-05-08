@@ -20,10 +20,3 @@ another address: 1124 N 24TH PL
        -  Here is the account number for this address: 246-0919.300 
        -  I would love to get an adjusted for the upcoming bills and get a credit for the previous ones 
 
-
-
-
-I see  I can get anythinhg. Getting and people number in Africa.  Reframe the question, II know .  Reframe the question. I think . City charge for sewer, 
-
-
-
