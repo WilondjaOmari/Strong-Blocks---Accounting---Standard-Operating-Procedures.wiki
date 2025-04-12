@@ -2,17 +2,9 @@
 
 **Step 1:**
 
-Locate the auto insurance bill in the forwarded email. Copy the Policy Number(s) (e.g., 52-178410-00). Do not copy anything beyond "DWELLING FIRE"; just copy the policy number.
+Locate the auto insurance bill Basecamp online. Copy the Policy Number(s) (e.g., 52-178410-00). Do not copy anything beyond "DWELLING FIRE"; just copy the policy number.
 
 **Step 2:**
-
-Log in to the Auto-Owners Insurance website using the correct credentials.
-
-**Step 3:**
-
-Use "Ctrl + F" to search for the Policy Number you copied in Step 1. This will help you quickly find the exact bill that needs to be updated.
-
-**Step 4:**
 
 Once you locate the correct bill, click on the billing document and download the ETF notice with the most recent date.
 
