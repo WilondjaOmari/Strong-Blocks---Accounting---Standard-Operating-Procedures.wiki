@@ -36,6 +36,8 @@ Review the list of past RentDynamics bills. Use the Memo field (which includes t
 
 **Bill Number:**  Copy the INVOICE # from the invoice and paste it into the Ref no. field.
 
+**Amount**: Copy and paste the amount from the invoice attachment 
+
 **Description and Memo:** Copy the exact description from the invoice and paste it into both the Description and Memo fields after the address so something like this # House address : Rent Plus Services Apr 2025
 
 **5. Attach the Invoice**
