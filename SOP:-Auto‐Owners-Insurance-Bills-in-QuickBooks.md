@@ -1,37 +1,53 @@
 **How to Upload and Update Auto-Owners Insurance in QuickBooks**
 
-**Step 1:**
+**Purpose:**
 
-Locate the auto insurance bill Basecamp online. Copy the Policy Number(s) (e.g., 52-178410-00). Do not copy anything beyond "DWELLING FIRE"; just copy the policy number.
+_To ensure accurate and consistent entry of Auto-Owners Insurance bills in QuickBooks for proper tracking and documentation._
 
-**Step 2:**
+**Step 1: Retrieve the Bill**
 
-Once you locate the correct bill, click on the billing document and download the ETF notice with the most recent date.
+Locate the Auto-Owners Insurance ETF notice on Basecamp.
 
-**Step 5:**
+The policy number is labeled as “BUSINESS OWNERS” on the attachment.
 
-Open the downloaded ETF notice to find the QuickBooks company you need to update. The company name should be centered on the left side of the document.
+Copy only the number shown next to “BUSINESS OWNERS” (e.g., 50-624133-00).
 
-**Step 6:**
+**Step 2: Review the Bill**
 
-Take note of the amount and the date displayed on the ETF bill.
+Take note of the amount and bill date from the ETF notice.
 
-**Step 7:**
+**Step 3: Open QuickBooks**
 
-Open the corresponding QuickBooks company. In the vendor section, search for "Auto-Owners Insurance" to load all bills, including those that haven't been updated.
+Open the correct QuickBooks company file that corresponds to the property.
 
-**Step 8:**
+**Step 4: Search for the Vendor**
 
-Find your bill by matching the date from the ETF notice. Verify by opening the bill and using "Ctrl + F" to search for the policy number, as multiple bills may have the same date.
+Go to the Vendor section.
 
-**Step 9:**
+Search for and select Auto-Owners Insurance.
 
-Update the bill in QuickBooks by entering the policy number in the reference number field and ensuring the correct amount is recorded.
+This will display all bills for that vendor, including those not yet updated.
 
-**Step 10:**
+**Step 5: Find the Matching Bill**
 
-Attach the downloaded ETF notice to the bill in QuickBooks.
+Look for the bill with the same date as shown on the ETF notice.
 
-**Step 11:**
+Open the bill and press Ctrl + F to search for the policy number, since multiple bills may share the same date.
 
-You're done!
+**Step 6: Update the Bill**
+
+In the Ref no. field, paste the policy number you copied.
+
+Make sure the amount matches the one on the ETF notice.
+
+**Step 7: Attach the ETF Notice**
+
+Download the ETF PDF from Basecamp.
+
+Upload and attach it to the bill in QuickBooks.
+
+**Step 8: Save the Bill**
+
+Click Save and Close.
+
+✅ You’re done!
