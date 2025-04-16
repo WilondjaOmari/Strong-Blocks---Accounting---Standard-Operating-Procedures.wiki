@@ -26,7 +26,7 @@ Enable all Memo, to help identify the correct bill.
 
 Use the filter dropdown to select Bill so you only see bills (not payments, credits, etc.).
 
-Review the list of past RentDynamics bills. Use the Memo field (which includes the property address) to match the current invoice with a previously entered bill that has the same address.
+Review the list of past RentDynamics bills. Use the Memo field (which includes the property address) to match the current invoice with a previously entered bill that has the same address
 
 **4. Update the Existing Bill**
 
@@ -36,7 +36,7 @@ Review the list of past RentDynamics bills. Use the Memo field (which includes t
 
 **Bill Number:**  Copy the INVOICE # from the invoice and paste it into the Ref no. field.
 
-**Description and Memo:** Copy the exact description from the invoice and paste it into both the Description and Memo fields.
+**Description and Memo:** Copy the exact description from the invoice and paste it into both the Description and Memo fields after the address so something like this # House address : Rent Plus Services Apr 2025
 
 **5. Attach the Invoice**
 
